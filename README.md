@@ -3,26 +3,23 @@
 This project is developed as part of an Agile practical assignment to understand team collaboration and version control.
 ## Team Members
 
-- Shinde Roshani
+- Shinde Roshani A
 
-- Thorat Sakshi
+- Thorat Sakshi B
 
-- Pardhi Rutika
+- Pardhi Rutika C
 
-- Walunj Pratiksha
+- Walunj Pratiksha D
 
-- Tarade Swapnil
+- Tarade Swapnil E
 
 ## Tools Used
-- GitHub
-
-- Agile Board
-
-- Markdown
 
 - CSS
 
 - HTML
+
+- C++
 
 ## Branching Strategy
 
